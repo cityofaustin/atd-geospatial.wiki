@@ -18,7 +18,7 @@ The  bike map is symbolized through the CTN's BIKE_LEVEL_OF_COMFORT field.  The 
 
 
 
-![](C:\Users\aland\Documents\ATD\bike_map.png)
+![](https://github.com/cityofaustin/atd-geospatial/blob/alan-deanda-bike-map-online-wiki-screenshots/bike_map.png)
 
 
 
@@ -42,7 +42,7 @@ The following is a set of steps to  take to make updates to the public-facing on
 
      
 
-     ![img](C:\Users\aland\Documents\ATD\tool_location.png) 
+ ![](https://github.com/cityofaustin/atd-geospatial/blob/alan-deanda-bike-map-online-wiki-screenshots/tool_location.png)
 
 5. This  tool allows us to extract from the CTN the only data that is pertinent  to the online bike map, which makes it faster to load and easier to use  on mobile devices. The parameters on the tool are to be set as follows:
 
