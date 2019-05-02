@@ -1,6 +1,4 @@
-# BIKE FACILITIES WORKFLOWS
-
-##Bike facility updates (on and off-street) affect several fields in the ctn
+## Bike facility updates (on and off-street) affect several fields in the ctn
 	-[] list of fields that are affected
 		-[] highlight those that have domains
 			-[] explain each domain value, and when to select it
