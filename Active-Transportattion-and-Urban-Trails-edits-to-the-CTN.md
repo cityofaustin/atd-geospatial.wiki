@@ -1,15 +1,15 @@
-## BIKE FACILITIES WORKFLOWS
+# BIKE FACILITIES WORKFLOWS
 
-bike facility updates (on and off-street) affect several fields in the ctn. 
-	[] list of fields that are affected
-		[] highlight those that have domains
-			[] explain each domain value, and when to select it
-				[] not all conditions described will be applicable in every scenario, and some may need clarification from staff, or field inspection
-		[] mark which fields require manual entry
-	[] sketch out relationship between fields
-		[] bike facility may be used to fill in the detailed cross section, for example
+##Bike facility updates (on and off-street) affect several fields in the ctn
+	-[] list of fields that are affected
+		-[] highlight those that have domains
+			-[] explain each domain value, and when to select it
+				-[] not all conditions described will be applicable in every scenario, and some may need clarification from staff, or field inspection
+		-[] mark which fields require manual entry
+	-[] sketch out relationship between fields
+		-[] bike facility may be used to fill in the detailed cross section, for example
 
-updates may also affect geometry
+##updates may also affect geometry
 	[] this mostly happens when new off-street facilities are added, as they will need to connect to the on-street segments for proper networking
 		[] off-street crossings:
 			these connect trails end-to-end across streets (and, ideally across ramps if they go along high-volume, high-speed roads)
@@ -17,6 +17,7 @@ updates may also affect geometry
 		[] off-street connectors:
 			these connect off-street segments end-to-end with on-street segments
 			off-street connectors may carry the level of comfort of the off-street facility if there is no street crossing
+## Urban Trails
 	[] urban trails geometries may vary from what is in the ctn
 		it is necessary to align ctn geometry to UT geometry
 		[] sometimes urban trails are more segmented than the CTN. this may be due to their need to track different surface types for maintenance, etc. to maintain parity between the networks, whenever an existing urban trail is segmented, the CTN must be split. once the split happens, both new segments will carry the original network_id, as this will be needed for joins that use the network_id, and each new segment will carry a matching urban_trail_network_id
