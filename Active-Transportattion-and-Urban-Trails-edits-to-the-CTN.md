@@ -34,11 +34,17 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * LOCATION
 
 [] highlight those that have domains
+
 [] explain each domain value, and when to select it
+
 [] not all conditions described will be applicable in every scenario, and some may need clarification from staff, or field inspection
+
 [] mark which fields require manual entry
+
 [] sketch out relationship between fields
+
 [] bike facility may be used to fill in the detailed cross section, for example
+
 
 ## Geometry Edits
 Geometric edits happen when new off-street facilities are added, and they will need to connect to the on-street segments for proper networking.
