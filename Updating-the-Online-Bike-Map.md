@@ -8,7 +8,7 @@ The webmap is saved in ArcGIS Online as: [Austin Bike Map](http://austin.maps.ar
 
 The  Feature Service is saved in ArcGIS Online as: [Austin_Bike_Map](http://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/Austin_Bike_Map/FeatureServer)
 
-The  mxd that overrides the Feature Service is saved here:  G:\ATD\ATD_GIS\Active_Transportation\BikeMap_OnlineVersion_Publish_2.mxd
+The  mxd that overrides the Feature Service is saved here: ATD_GIS\Active_Transportation\BikeMap_OnlineVersion_Publish_2
 
 The Bike Map Vector Tile Basemap is saved in ArcGIS Online as: [Bike Map Background](https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer)
 
@@ -32,11 +32,11 @@ The following is a set of steps to  take to make updates to the public-facing on
 
 1. In ArcMap, open the following mxd:
 
-2. - G:\ATD\ATD_GIS\Active_Transportation\AD_CTN_EDITING.mxd
+2. - ATD_GIS\Active_Transportation\AD_CTN_EDITING
 
    - -  Make sure edits in the CTN's BIKE_LEVEL_OF_COMFORT field have been saved.
 
-3. From the ArcCatalog sidebar, navigate to G:\ATD\ATD_GIS\Active_Transportation\CTN_AGOL_BikeMap_Exports.gdb\ and click on the CTN Bike Map toolbox and double-click on CTN Online Bike Map Exporter:
+3. From the ArcCatalog sidebar, navigate to ATD_GIS\Active_Transportation\CTN_AGOL_BikeMap_Exports.gdb\ and click on the CTN Bike Map toolbox and double-click on CTN Online Bike Map Exporter:
 
 4. - 
 
@@ -66,10 +66,10 @@ The following is a set of steps to  take to make updates to the public-facing on
 
    - - **Front:**
 
-     - 1. G:\ATD\ATD_GIS\Active_Transportation\CTN_AGOL_BikeMap_Exports.gdb\BikeMap_Export_%Today's Date%
+     - 1. ATD_GIS\Active_Transportation\CTN_AGOL_BikeMap_Exports.gdb\BikeMap_Export_%Today's Date%
 
      - **Back:**
 
-     - 1. G:\ATD\ATD_GIS\Active_Transportation\CTN_AGOL_BikeMap_Exports.gdb\BikeMap_Export_%Today's Date%_greenbacks
+     - 1. ATD\ATD_GIS\Active_Transportation\CTN_AGOL_BikeMap_Exports.gdb\BikeMap_Export_%Today's Date%_greenbacks
 
 7. Once  both top and background layers are saved, notify the ATD ArcGIS Online  Manager so they can switch the old layers for the new.
