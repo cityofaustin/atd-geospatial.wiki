@@ -10,7 +10,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * PREFIX_DIRECTION: From Street Segment feature  
 
     | Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | E | East |
     | N | North |
     | S | South |
@@ -25,7 +25,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * SUFFIX_DIRECTION: From Street Segment feature
 
     | Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | EB | Eastbound |
     | NB | Northbound |
     | SB | Southbound |
@@ -34,14 +34,14 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * ORIENTATION: Orientation of segment, from  E to W or N to S
 
     | Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | NS | North to South |
     | EW | East to West |
 
 * **MODIFICATION:** Type of modification made to feature
 
 	| Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | Added | New feature |
     | Attribute | Attribute change |
     | Geography | Re-alignments |
@@ -51,7 +51,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * **LINE_TYPE:** Location of the line in the network
 
 	| Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | On-Street | Roadways |
     | Off-Street | Trails, transit |
     | Off-Street Connector | Connects off-street facilities with on-street facilities |
@@ -60,7 +60,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * **BUILT_STATUS:** Current status of Urban Trails. _This field needs to be renamed URBAN_TRAIL_BUILT_STATUS, moved to the Urban Trails section, and the domains need to match those of the Urban Trails dataset._
 
 	| Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | Existing | Existing Urban Trail |
     | Funded | Funded Urban Trail |
     | Proposed | Proposed Urban Trail |
@@ -68,7 +68,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * **FACILITY_TYPE:** Type of facility by mode. _This field's domains may need updating. Purpose may need to be revisited. Transit value may be added to LINE_TYPE and Urban Trail facility type may be tracked through URBAN_TRAIL_NETWORK_ID IS NOT NULL query, etc._
 
 	| Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | Roadway | Roadway |
     | Transit | Transit |
     | Urban Trail | Urban Trail |
@@ -76,7 +76,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * **BICYCLE_FACILITY:** Type of bicycle facility. _Will include a 3rd column with either a screenshot or a link to examples of each facility type._
 
 	| Domain | Domain Description | Visual Description |
-    | ------- | ------------------ | ------------------ |
+    | ------ | ------------------ | ------------------ |
     | Bike Lane | A portion of the roadway that has been designated by striping, signage, and pavement markings for the preferential or exclusive use by bicyclists. A bike lane has no physical barrier (bollards, medians, raised curbs, etc) that restrict the encroachment of motorized traffic. Bike lanes are traditionally located on the right-hand side of the street, but can be located on the left-hand side of the street in specific situations. Bike lanes typically run in the same direction as traffic. See Bike Lane - Contraflow below for other configurations. | | |
     | Bike Lane - Buffered | Similar in every way to a bike lane, but are typically wider, and are separated from traffic by two wide stripes, as opposed to the single stripe of conventional bike lanes. | |
     | Bike Lane - Climbing | Climbing Bike Lanes are installed on steep roads going up hill in order to allow cyclists to climb the hill at their own pace, and without traffic intereference. In most cases where climbing bike lanes exist, only a sharrow is used in the down-hill direction. In cases where climbing bike lanes and sharrows are present, mark the bicycle facility as a climbing lane (see South Lamar between Barton Springs and Treadwell for an example). | |
@@ -98,7 +98,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * ONE_WAY: Direction of Travel
 
 	| Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | N | None |
     | FT | To-from (order in which segment was digitized) | |
     | TF | From-to (order in which segment was digitized) | |
@@ -146,7 +146,7 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 * STREET_LEVEL: Street type level (currently only using numbers as values) _Need actual definition as to what the levels represent._
 
 	| Domain | Domain Description |
-    | ------- | ------------------ |	
+    | ------ | ------------------ |	
     | 0 | Level 0 |
     | 1 | Level 1 |
     | 2 | Level 2 |
@@ -154,11 +154,11 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 	| 4 | Level 4 |
 	| 5 | Level 5 |
 
-* BIKE_ROUTE_NAME: Namem of designated bike route
-* **BIKE_LEVEL_OF_COMFORT:** Level of Comfort of bike facility. _for more on level of comfort mapping [this is a summary](https://www.portlandoregon.gov/transportation/article/158497) and this is [the study](https://www.portlandoregon.gov/transportation/44597?a=237507). The following articles detail how comfort level mapping is used in austin: [Article 1](https://peopleforbikes.org/blog/mapping-comfort-how-psychological-stress-influences-bike-maps/), and [Article 2](https://peopleforbikes.org/blog/mapping-comfort-part-ii-the-new-frontier-in-online-bicycle-maps/)
+* BIKE_ROUTE_NAME: Name of designated bike route
+* **BIKE_LEVEL_OF_COMFORT:** Level of Comfort of bike facility. See Reference section for more on Level of Comfort Mapping.
 
 	| Domain | Domain Description | Visual Representation |
-    | ------- | ------------------ | -------------------- |	
+    | ------ | ------------------ | --------------------- |	
     | High (H) | High Comfort ratings are most commonly associated with Protected and Buffered Bike Lanes, given the separation from traffic. However, other factors may result in other bike facilities to receive this rating, such as traffic volume, so it is possible that Bike Lanes, and even Shared Lanes receive this rating. | |
     | High Paved (HP) | High Paved Comfort ratings are used on paved trails, typically Urban Trails (paved, 10'-12' wide) | |
     | High Unpaved (HU) | High Unpaved Comfort ratings are used for unpaved trails that are suitable for transportation by users of all ages and abilities. This typically includes crushed granite trails shared with pedestrians (see Lady Bird Lake Trail), but would not include the Barton Creek Greenbelt, as it is more difficult terrain that is only truly accessible on a mountain bike and requires significant skill to traverse. | |
@@ -170,45 +170,99 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 	| Minor Trail (TC) | This rating applies to  trails, whether paved or unpaved that is accessible to people of all ages and abilities, but that is not wide enough to accommodate two-way traffic easily. These are often connections from trails to on-street facilities. | |
 	
 	
-* REC_BICYCLE_FACILITY
-* REC_BICYCLE_AAANETWORK
-* REC_BIKE_PRIORITY
-* REC_URBAN_TRAIL_PRIORITY
-* CREATED_BY
-* CREATED_DATE
-* MODIFIED_BY
-* MODIFIED_DATE
-* **URBAN_TRAIL_NETWORK_ID**
-* **URBAN_TRAILS_DATA_SOURCE**
-* URBAN_TRAIL_TYPE
-* LOCATION
+* REC_BICYCLE_FACILITY: recommended bicycle facility in 2014 Bike Plan
+	
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Same as BICYCLE_FACILITY above | Same as BICYCLE_FACILITY above |
 
-[] highlight those that have domains
+* REC_BICYCLE_AAANETWORK: All Ages and Abilities Network, as adopted by or proposed to Austin City Council.  
+	
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | CouncilAdopted | AAA Facility adopted by Austin City Council |
+	| CouncilAdoptedAltAlignment | AAA Facility alternate alignment adopted by Austin City Council |
+	| Proposed | AAA Facility proposed to Austin City Council |
+	
+* REC_BIKE_PRIORITY: Recommended Bicycle Facility in the All Ages & Abilities Network.
 
-[] explain each domain value, and when to select it
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Y | Yes |
+	| N | No |
+		
+* REC_URBAN_TRAIL_PRIORITY: Tier recommended in the 2014 Urban Trails Master Plan
 
-[] not all conditions described will be applicable in every scenario, and some may need clarification from staff, or field inspection
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Tier 1 | Tier 1 Trails... _grab definition from UTMP._ |
+	| Tier 2 | Tier 2 Trails... _grab definition from UTMP._ |
+* CREATED_BY: Automatically filled audit field
 
-[] mark which fields require manual entry
+* CREATED_DATE: Automatically filled audit field
 
-[] sketch out relationship between fields
+* MODIFIED_BY: Automatically filled audit field
 
-[] bike facility may be used to fill in the detailed cross section, for example
+* MODIFIED_DATE: Automatically filled audit field
+
+* **URBAN_TRAIL_NETWORK_ID:** ID field imported from the urban.trail.network dataset on MAINT. For more information on this field and how to update it, see Geometry Edits section below.
+
+* **URBAN_TRAILS_DATA_SOURCE:** Source for Urban Trail. _Need to update domain to include all current values in urban.trail.network dataset on MAINT._
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | UTMP | 2014 Urban Trails Master Plan |
+	| ASMP | Austin Strategic Mobility Plan |
+
+* URBAN_TRAIL_TYPE: _Need definition from Urban Trails Staff._
+
+* LOCATION: Relative location of Urban Trail.
+
+
+### NOTE:
+Not all conditions described will be applicable in every scenario, and some may need clarification from staff, or field inspection
+
+#### PENDING in this section: 
+
+-[] Sketch out relationship between fields
+
+-[] Bike facility may be used to fill in the detailed cross section
 
 
 ## Geometry Edits
 Geometric edits happen when new off-street facilities are added, and they will need to connect to the on-street segments for proper networking.
+
 [] off-street crossings:
-these connect trails end-to-end across streets (and, ideally across ramps if they go along high-volume, high-speed roads)
+these connect trails end-to-end across streets (and, ideally across ramps if they go along high-volume, high-speed roads).
 off-street crossings generally carry the level of comfort, which will may be lower than the level of comfort of the off-street facility, depending on several factors
-[] off-street connectors:
-these connect off-street segments end-to-end with on-street segments
+
+[] off-street connectors:these connect off-street segments end-to-end with on-street segments. 
 off-street connectors may carry the level of comfort of the off-street facility if there is no street crossing
+
 ## Urban Trails
-[] urban trails geometries may vary from what is in the ctn
-it is necessary to align ctn geometry to UT geometry
-[] sometimes urban trails are more segmented than the CTN. this may be due to their need to track different surface types for maintenance, etc. to maintain parity between the networks, whenever an existing urban trail is segmented, the CTN must be split. once the split happens, both new segments will carry the original network_id, as this will be needed for joins that use the network_id, and each new segment will carry a matching urban_trail_network_id
-[] typically trail - paved is the bike facility that goes on an urban trail. however, note that bridges are bike facilities as well, and whenever an urban trail includes a bridge, the bridge must be accounted for. bike_facility trail - paved is usually assigned to either off-street connectors or off-street crossings depending on which geometry carries the level of comfort.
-[] because the definition of an urban trail has been evolving since the UTMP adoption of 2014, the bike_facility may sometimes be trail - unpaved
+
+[] urban trails geometries may vary from what is in the ctn. it is necessary to align ctn geometry to UT geometry.
+
+[] sometimes urban trails are more segmented than the CTN. this may be due to their need to track different surface types for maintenance, etc. to maintain parity between the networks, whenever an existing urban trail is segmented, the CTN must be split. once the split happens, both new segments will carry the original network_id, as this will be needed for joins that use the network_id, and each new segment will carry a matching urban_trail_network_id.
+
+[] typically `Trail - Paved` is the bike facility that goes on an urban trail. However, note that bridges are bike facilities as well, and whenever an urban trail includes a bridge, the bridge must be accounted for. bike_facility `Trail - Paved` is usually assigned to either off-street connectors or off-street crossings depending on which geometry carries the level of comfort.
+
+[] because the definition of an urban trail has been evolving since the UTMP adoption of 2014, the bike_facility may sometimes be `trail - unpaved`
+
 [] not all segments from the urban trails dataset imported into the ctn will carry a high comfort paved rating. as previously mentioned, whenever a trail crosses a street, the crossing will be a lower comfort level. typically the comfort level assigned to crossings is medium, but there are trails that cross roads with lower than medium level of comforts. in these cases, it would be more accurate to record the level of crossing as lower than medium, although rules for assigning these values remain to be developed. it is possible that it may vary intersection by intersection. however, it is an important task, as it is not true that a street crossing is as comfortable as being on the off-street trail itself, and to record its level of comfort accurately may help guide planning decisions regarding intersection improvements.
+
 [] it is not only crossings and connectors that may be lower than high paved level of comfort. if an urban trail is not offset from a high-speed high-volume road, it may be inappropriate to assign high paved, and it may be better to assign helpful sidewalk level of comfort to it. the off-set distance is not a set measurement (although there could be a minimum threshold for high-paved) and may depend on other attributes of the parallel road.
+
+### Reference Documents:
+
+[2014 Bicycle Master Plan Update](https://austintexas.gov/sites/default/files/files/2014_Austin_Bicycle_Master_Plan__Reduced_Size_.pdf)
+
+[2014 Urban Trails Master Plan](https://app.box.com/s/i80p4ee7vytuq67k9pgz)
+
+[4 types of cyclists summary](https://www.portlandoregon.gov/transportation/article/158497)
+
+[Study on 4 types of cyclists](https://www.portlandoregon.gov/transportation/44597?a=237507). 
+
+[Level of Comfort Mapping in Austin Part 1](https://peopleforbikes.org/blog/mapping-comfort-how-psychological-stress-influences-bike-maps/)
+
+[Level of Comfort Mapping in Austin Part 2](https://peopleforbikes.org/blog/mapping-comfort-part-ii-the-new-frontier-in-online-bicycle-maps/)
