@@ -1,41 +1,50 @@
-* SEGMENT_ID: Unique segment id from Street Segment feature, NULL if modified
-
-* NETWORK_ID: Unique id based on segment id or object id if feature was modified
-
-* FULL_STREET_ NAME: From Street Segment feature
-
-* PREFIX_DIRECTION: From Street Segment feature  
-
-    | Domain | Domain Description |
+## Identification Fields
+* UNIQUE_ID
+* SEGMENT_ID: Unique segment id from Street Segment feature, NULL if modified.
+* NETWORK_ID: Unique id based on segment id or object id if feature was modified.
+* FULL_STREET_ NAME: From Street Segment feature.
+* PREFIX_DIRECTION: From Street Segment feature.
+    
+	| Domain | Domain Description |
     | ------ | ------------------ |	
     | E | East |
     | N | North |
     | S | South |
     | W | West |
-
-* PREFIX_TYPE: From Street Segment feature
-
-* STREET_NAME: : From Street Segment feature
-
-* STREET_TYPE: : From Street Segment feature
-
-* SUFFIX_DIRECTION: From Street Segment feature
-
-    | Domain | Domain Description |
+	
+* PREFIX_TYPE: From Street Segment feature.
+* STREET_NAME: From Street Segment feature.
+* STREET_TYPE: From Street Segment feature.
+* SUFFIX_DIRECTION: From Street Segment feature.
+    
+	| Domain | Domain Description |
     | ------ | ------------------ |	
     | EB | Eastbound |
     | NB | Northbound |
     | SB | Southbound |
     | WB | Westbound |
 
-* ORIENTATION: Orientation of segment, from  E to W or N to S
-
-    | Domain | Domain Description |
+* SEGMENT_LIMITS: Use to field calculate FROM_STREET, TO_STREET.
+* FROM_STREET: Beginning intersecting street name, from E to W or N to S.
+* TO_STREET: Ending intersecting street name, from E to W, or N to S.
+* ORIENTATION: Orientation of segment, from  E to W or N to S.
+    
+	| Domain | Domain Description |
     | ------ | ------------------ |	
     | NS | North to South |
     | EW | East to West |
 
-* **MODIFICATION:** Type of modification made to feature
+* SORT_ORDER: Order of segments, from E to W or N to SB.
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | NS | North to South |
+    | EW | East to West |
+
+* FROM_ADDRESS: Address range minimum from street segment feature, not zero.
+* TO_ADDRESS: Address range maximum from street segment feature.
+* PLACE_TEXT: Address range and full street name.
+* MODIFICATION: Type of modification made to feature.
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
@@ -45,7 +54,7 @@
     | Split | Splitting lines |
 	| None | None |
 	
-* **LINE_TYPE:** Location of the line in the network
+* LINE_TYPE: Location of the line in the network.
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
@@ -54,7 +63,7 @@
     | Off-Street Connector | Connects off-street facilities with on-street facilities |
     | Street Crossing | Shows off-street facilities' continuity across streets |
 	
-* **BUILT_STATUS:** Current status of Urban Trails. _This field needs to be renamed URBAN_TRAIL_BUILT_STATUS, moved to the Urban Trails section, and the domains need to match those of the Urban Trails dataset._
+* BUILT_STATUS: Current status of Urban Trails. 
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
@@ -62,7 +71,9 @@
     | Funded | Funded Urban Trail |
     | Proposed | Proposed Urban Trail |
 	
-* **FACILITY_TYPE:** Type of facility by mode. _This field's domains may need updating. Purpose may need to be revisited. Transit value may be added to LINE_TYPE and Urban Trail facility type may be tracked through URBAN_TRAIL_NETWORK_ID IS NOT NULL query, etc._
+	_NOTE: This field needs to be renamed URBAN_TRAIL_BUILT_STATUS, moved to the Urban Trails section, and the domains need to match those of the Urban Trails dataset._
+	
+* FACILITY_TYPE: Type of facility by mode.
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
@@ -70,7 +81,31 @@
     | Transit | Transit |
     | Urban Trail | Urban Trail |
 	
-* **BICYCLE_FACILITY:** Type of bicycle facility. _Will include a 3rd column with either a screenshot or a link to examples of each facility type._
+	_NOTE: This field's domains may need updating. Purpose may need to be revisited. Transit value may be added to LINE_TYPE and Urban Trail facility type may be tracked through URBAN_TRAIL_NETWORK_ID IS NOT NULL query, etc._
+
+## Traveled Way
+
+* THROUGH_LANES: Number of total through lanes.
+* INSIDE_LANE_WIDTH: Width of inside lanes, if different from THROUGH_LANE_WIDTH.
+* OUTSIDE_LANE_WIDTH: Width of outside lanes, if different from THROUGH_LANE_WIDTH.
+* THROUGH_LANE_WIDTH: Through lane width.
+
+	_NOTE: Re-order to be placed between THROUGH_LANES and INSIDE_LANE_WIDTH fields._
+	
+* MEDIAN: Type of median.
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Raised | Raised Median |
+    | CLT | Center Lane Turn |
+    | Undivided | Undivided |
+
+* LEFT_TURN_LANES: Number of left turn lanes.
+* MEDIAN_WIDTH: Width of median
+	
+	_NOTE: Re-order to be placevd between MEDIAN and LEFT_TURN_LANES fields._
+	
+* BICYCLE_FACILITY: Type of bicycle facility. 
 
 	| Domain | Domain Description | Visual Description |
     | ------ | ------------------ | ------------------ |
@@ -91,53 +126,68 @@
 	| Trail - Paved | Paths physically separated from motorized vehicular traffic by an open space or barrier and are located either within the road right-of-way, or accomodated in another way, such as parkland. Paved Trails are shared by multiple users, and may also be known as Urban Trails or Shared Use Path, depending on jurisdiction. | |
 	| Trail - Unpaved | Crushed granite trails that are typically ADA-accessible | |
 	| Bridge | Bridges connect facilities across natural barriers, such as creeks. Bridges are only attributed as such when they connect off-street facilities, such as paved and unpaved trails. It is not necessary to designate roadway bridges, such as the Ann Richards Bridge. | |
+	
+	_NOTE: Will include a 3rd column with either a screenshot or a link to examples of each facility type._
 
-* ONE_WAY: Direction of Travel
+* BICYCLE_FACILITY_WIDTH: Width of bicycle facility.
+* ONE_WAY: Direction of Travel.
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
     | N | None |
-    | FT | To-from (order in which segment was digitized) | |
-    | TF | From-to (order in which segment was digitized) | |
-	| B | Bidirectional | |
+    | FT | To-from (order in which segment was digitized) |
+    | TF | From-to (order in which segment was digitized) |
+	| B | Bidirectional |
 	
-* **CROSS_SECTION_DETAIL:** This is a detailed cross section denoting road elements including auto lanes, center turn lanes, bike lanes, medians, shoulders and any other area that may occur between face of curbs or edge of pavements. Anytime a transition occurs either by pavement marker or physical barrier, a new item should be noted and separated with a “-“. Examples detailed cross sections are shown below:
-
-	4 Lane divided with a median: T-T-MED-T-T
-
-	3 Lane section with Bike Lanes: BL-T-CTL-T-BL
-
-	2 Lane undivided: T-CL-T
-
-	Unmarked Road: UNMARKED
-
-	2 lane one-way road: OW-T-T
-
-	The following designations should be used as a comprehensive library of “tags” for this attribute:
-
-	* BL = Bike Lane
-	* BBL = Buffered Bike Lane
-	* PBL = Protected Bike Lane One-way (behind raised curb or another physical separator)
-	* CTT = Protected Bike Lane Two-way (Two-way Cycletrack)
-	* CL = Center Line
-	* CTL = Center Turn Lane
-	* MED = Median (can be curbed or open ditch)
-	* OW = One Way road (should be used to denote one-way roads at beginning of description)
-	* P = Parking
-	* S = Shoulder
-	* UNMARKED = No pavement markings
-
-* **CROSS_SECTION_GENERAL:** This is a generalized classification of a roadway that describes a few things: number of lanes, if a segment is divided or undivided (center turn lanes will be an odd number undivided), if a facility is one-way. In addition, if a road is a 2-lane undivided or 3-lane undivided, special designation should be given for highways (-H) and gravel road types (-G). Highways can be defined as TxDOT or County Facilities (FM, RM, CR, SH, etc. designations) or 50 mph and up. This will be used for capacity determination in future stages of the CIP process. Possible Entries are: 2U, 2U-H, 2U-G, 3U, 3U-H, 4D, 4U, 5U, 6D, 7U, 2O, 3O, 4O (any of these designations can include “-OP” for on-street parking).
-
-	T-T-MED-T-T = 4D (4 travel lanes with a raised median)
+* MARKINGS: Denotes whether markings are present in segment.
 	
-	BL-T-T-MED-T-T-BL = 4D (4 travel lanes with a raised median) and Existing Bicycle Facility says Bike Lane
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Y | Yes |
+    | N | No |
 	
-	BBL-T-CTL-T-BBL = 3U (2 travel lanes with a center turn lane) and Existing Bicycle Facility say Buffered Bike Lane
+* CROSS_SECTION_DETAIL: Denotes road elements including auto lanes, center turn lanes, bike lanes, medians, shoulders and any other area that may occur between face of curbs or edge of pavements. Any time a transition occurs either by pavement marker or physical barrier, a new item should be noted and separated with a “-“. The following designations should be used as a comprehensive library of “tags” for this attribute field:
+
+	| Tag | Definition |
+	| --- | ---------- |
+	| BL | Bike Lane |
+	| BBL | Buffered Bike Lane |
+	| PBL | Protected Bike Lane One-way (behind raised curb or another physical separator) |
+	| CTT | Protected Bike Lane Two-way (Two-way Cycletrack) |
+	| CL | Center Line |
+	| CTL | Center Turn Lane |
+	| MED | Median (can be curbed or open ditch) |
+	| OW | One Way road (should be used to denote one-way roads at beginning of description) |
+	| P | Parking |
+	| S | Shoulder |
+	| UNMARKED | No pavement markings |
+
+	Examples detailed cross sections are shown below:
+
+	| Detailed Cross Section | Description |
+	| ---------------------- | ----------- |
+	| T-T-MED-T-T | 4 travel lanes divided by a median |
+	| BL_T_CTL_T_BL | 3 travel lanes road with a center turn lane and a bike lane |
+	| T-CL-T | 2 travel undivided |
+	| UNMARKED | Unmarked road |
+	| OW-T-T | 2 travel lanes, one way |
 	
-	T-T-CTL-T-T = 5U (4 travel lanes with a center turn lane)
+* CROSS_SECTION_GENERAL: This is a generalized classification of a roadway that describes: number of lanes; if a segment is divided or undivided (center turn lanes will be an odd number if undivided); or if a facility is one-way. In addition, if a road is a 2-lane undivided or 3-lane undivided, special designation should be given for highways (-H), rural county roads (-N) and gravel road types (-G). Highways can be defined as TxDOT or County Facilities (FM, RM, CR, SH, etc. designations) or 50 mph and up. Any of these designations can include “-O” or "-OP" for on-street parking. Possible entries include, but are not limited to:
+
+	| Detailed Cross Section | General Cross Section | Description | Example (NETWORK_ID) |
+	| ---------------------- | --------------------- | ----------- | -------------------- |
+	| OW-T-T-CTT | 2O | 2 travel lanes one way and protected 2-way bike lane | 2036220 |
+	| T-CL-T | 2U | 2 travel lanes, undivided | 2023469 |
+	| <null> | 2U-G | 2 travel lanes, undivided | 2015126 |
+	| T-CL-T | 2U-H | 2 travel lanes, highway | 5122042 |
+	| BBL-T-CTL-T-BBL | 3U | 2 travel lanes with a center turn lane and buffered bike lanes | 2023209 |
+	| T-CL-CTL-T | 3U-H | 2 hghway travel lanes with a center turn lane | 2028269 |
+	| T-T-CL-T-T | 4U | 4 travel lanes with a Centerline | 2015302 |
+	| T-T-MED-T-T | 4D | 4 travel lanes with a raised median | 59895 |
+	| BL-T-T-MED-T-T-BL | 4D | 4 travel lanes with a raised median and bike lanes | 59327 |
+	| T-T-CTL-T-T | 5U | 4 travel lanes with a center turn lane | 2015570 |
 	
-	T-T-CL-T-T = 4U (4 travel lanes) CL = Centerline
+## Streetside
 
 * STREET_LEVEL: Street type level (currently only using numbers as values) _Need actual definition as to what the levels represent._
 
