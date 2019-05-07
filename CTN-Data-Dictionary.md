@@ -200,6 +200,26 @@
 	| 4 | Level 4 |
 	| 5 | Level 5 |
 
+* SIDEWALK_WIDTH: Width of sidewalk.
+* PLANTING_ZONE: Width of planting/furniture zone.
+* BAR_DITCH_WIDTH: Width of bar ditch, if present.
+* BUILDING_SETBACK: Building setback from curb.
+
+## Right of Way
+
+* RIGHT_OF_WAY_MINIMUM: Calculated length between property lines.
+* RIGHT_OF_WAY_MAXIMUM: Calculated length between property lines.
+* RIGHT_OF_WAY_AVERAGE: Calculated length between property lines.
+* RIGHT_OF_WAY_MEDIAN: Calculated length between property lines.
+* RIGHT_OF_WAY_CONSTRAINED: Assessment of existing ROW and future ROW.
+	
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Y | Yes |
+    | N | No |
+
+## Context
+
 * BIKE_ROUTE_NAME: Name of designated bike route
 * **BIKE_LEVEL_OF_COMFORT:** Level of Comfort of bike facility. See Reference section for more on Level of Comfort Mapping.
 
