@@ -130,6 +130,20 @@
 	_NOTE: Will include a 3rd column with either a screenshot or a link to examples of each facility type._
 
 * BICYCLE_FACILITY_WIDTH: Width of bicycle facility.
+* OUTSIDE_TURN_LANE_WIDTH: Width of outside turn lane, if present.
+* PARKING: Type of parking, if present.
+
+	| Domain | Domain Description |
+	| ------ | ------------------ |	
+    | Parallel | Parallel parking |
+    | Angled Head-in | Angled head-in parking |
+    | Angled Back-in | Angled back-in parking |
+	| Head-In | Head-in parking |
+	| None | None |
+	
+* PARKING_WIDTH: Width of parking, if present.
+* SHOULDER_WIDTH: Width of shoulder, if present.
+* PAVEMENT_WIDTH: Width from curb to curb, including median.
 * ONE_WAY: Direction of Travel.
 
 	| Domain | Domain Description |
@@ -189,16 +203,14 @@
 	
 ## Streetside
 
-* STREET_LEVEL: Street type level (currently only using numbers as values) _Need actual definition as to what the levels represent._
-
+* SIDEWALK: Presence of sidewalk.
+	
 	| Domain | Domain Description |
     | ------ | ------------------ |	
-    | 0 | Level 0 |
-    | 1 | Level 1 |
-    | 2 | Level 2 |
-    | 3 | Level 3 |
-	| 4 | Level 4 |
-	| 5 | Level 5 |
+    | EX | Existing |
+    | AB | Absent |
+	| EXD | Existing with Driveways |
+	| EXG | Existing with Gaps |
 
 * SIDEWALK_WIDTH: Width of sidewalk.
 * PLANTING_ZONE: Width of planting/furniture zone.
@@ -219,6 +231,38 @@
     | N | No |
 
 ## Context
+
+* JURISDICTION: Type of jurisdiction a segment may fall in.
+
+	_NOTE: This field needs domains._
+	
+* MAINTENANCE_AGENCY: Maintenance agency per segment.
+
+	_NOTE: This field needs domains._
+	
+* COMMUNITY_CONTEXT: CodeNEXT transects.
+	
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Centers and Corridors | Centers and Corridors |
+    | Urban | Urban |
+    | Suburban | Suburban |
+    | Special District - Downtown | Special District - Downtown |
+	| Special District - Hill Country | Special District - Hill Country |
+	| Special District - Industrial | Special District - Industrial |
+	
+* STREET_LEVEL: Street level type.
+
+	_NOTE: Need actual definition as to what the levels represent._
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | 0 | Level 0 |
+    | 1 | Level 1 |
+    | 2 | Level 2 |
+    | 3 | Level 3 |
+	| 4 | Level 4 |
+	| 5 | Level 5 |
 
 * BIKE_ROUTE_NAME: Name of designated bike route
 * **BIKE_LEVEL_OF_COMFORT:** Level of Comfort of bike facility. See Reference section for more on Level of Comfort Mapping.
