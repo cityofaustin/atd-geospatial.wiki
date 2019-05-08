@@ -251,9 +251,9 @@
 	| Special District - Hill Country | Special District - Hill Country |
 	| Special District - Industrial | Special District - Industrial |
 	
+	_NOTE: This field will need some re-purposing, as CodeNEXT has been scrapped, and council has yet to settle on its successor._
+	
 * STREET_LEVEL: Street level type.
-
-	_NOTE: Need actual definition as to what the levels represent._
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
@@ -264,8 +264,66 @@
 	| 4 | Level 4 |
 	| 5 | Level 5 |
 
-* BIKE_ROUTE_NAME: Name of designated bike route
-* **BIKE_LEVEL_OF_COMFORT:** Level of Comfort of bike facility. See Reference section for more on Level of Comfort Mapping.
+	_NOTE: Need actual definition as to what the levels represent._
+	
+* FUNCTIONAL_CLASSIFICATION: Functional classification from PWD.
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Interstate, Freeway, Expressway, Toll | Interstate, Freeway, Expressway, Toll |
+    | US and State Highway | US and State Highway |
+    | Arterial | Arterial |
+    | Collector | Collector |
+	| Local | Local |
+	| Alley | Alley |
+	| Ramps and Turnarounds | Ramps and Turnarounds |
+	| Private Roads | Private Roads |
+	
+* LAND_USE: Existing Adjacent land use(s).
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Residential | Residential |
+    | Commercial | Commercial |
+    | Mixed Use | Mixed Use |
+    | Industrial | Industrial |
+	| Civic | Civic |
+	| Parks and Open Space | Parks and Open Space |
+	| Undeveloped | Undeveloped |
+
+* SUBCHAPTER_E: Subchapter E Trigger.
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Core Transit Corridor | Core Transit Corridor |
+    | Urban Roadway | Urban Roadway |
+    | No | No |
+	
+	_NOTE: Define Subchapter E. Believed to be used for Street Impact Fee (SIF) studies._
+	
+* TRANSIT: Type of transit route(s).
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Local | Local |
+    | Limited | Limited |
+    | Feeder | Feeder |
+    | Crosstown | Crosstown |
+	| Special | Special |
+	| Express | Express |
+	| MetroRapid | MetroRapid |
+	| MetroRail | MetroRail |
+	| UT Shuttle | UT Shuttle |
+	| Regional | Regional |
+	| None | None |
+	
+	_NOTE: Some of these values may have changed since CapMetro's CapReMap. Regional data should come from Capital Area Rural Transit System (CARTS)._
+* TRANSIT_STOPS: Number of stops.
+	
+	_NOTE: Ensure description fits purpose / actual data in CTN vs. other transit-related fields._
+	
+* BIKE_ROUTE_NAME: Name of designated bike route.
+* BIKE_LEVEL_OF_COMFORT: Level of Comfort of bike facility. See Reference section for more on Level of Comfort Mapping.
 
 	| Domain | Domain Description | Visual Representation |
     | ------ | ------------------ | --------------------- |	
