@@ -337,13 +337,79 @@
 	| Helpful Sidewalk (SS) | Helpful Sidewalk ratings are given to sidewalks that provide a safer connection between bicycle facilities than riding on the road. Helpful sidewalks are typically found along highways, and may sometimes connect to to paved and unpaved trails. | |
 	| Minor Trail (TC) | This rating applies to  trails, whether paved or unpaved that is accessible to people of all ages and abilities, but that is not wide enough to accommodate two-way traffic easily. These are often connections from trails to on-street facilities. | |
 	
+* SPEED_LIMIT: Speed limit.
+* AVERAGE_SPEED: Average speed from speed study.
+* PERCENTILE_SPEED: 85th percentile (MPH) from speed study.
+* SPEED_STUDY_DATE: Date of speed study.
+* TRAFFIC_VOLUME: Total vehicular 24-hour volume from traffic study.
+* TRAFFIC_VOLUME_SOURCE: Source of traffic volume study.
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | COA | City of Austin |
+	| TXDOT | Texas Department of Transportation |
+	| TIA | _Need disambiguation._ |
+
+## Street Network Plan Recommendations
+
+* IMPROVEMENT: Type of the improvements
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | New Roadway | New Roadway |
+	| New Bike Facility | New Bike Facility (all line types) |
+	| New Urban Trail | New Urban Trail (off-street, off-street connector,a nd street crossing only) |
+	| Widen Roadway | Widen Roadway |
+	| Reconstruction | Reconstruction |
+	| Restriping | Restriping |
+	| None | None |
+	
+* REQUIRED_RIGHT_OF_WAY: Amount of Right of Way required for ultimate cross section.
+* REC_THROUGH_LANES: Recommended through lanes.
+* REC_INSIDE_LANE_WIDTH: Recommended wide of inside through lanes, if different.
+* REC_OUTSIDE_LANE_WIDTH: Recommended width of outside lanes, if different.
+* REC_THROUGH_LANE_WIDTH: Recommended width of through lanes.
+	
+	_NOTE: Need to move this field up to be between REC_THROUGH_LANES and REC_INSIDE_LANE_WIDTH._
+
+* REC_MEDIAN: Type of median recommended in ultimate cross section.
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | Raised | Raised Median |
+    | CLT | Center Lane Turn |
+    | Undivided | Undivided |
+	
+* REC_LEFT_TURN_LANES:	Recommended number of left turn lanes.
+* REC_MEDIAN_WIDTH: Recommended median width.
+
+	_NOTE: Need to move this field up to be between REC_MEDIAN and REC_LEFT_TURN_LANES._
 	
 * REC_BICYCLE_FACILITY: recommended bicycle facility in 2014 Bike Plan
 	
 	| Domain | Domain Description |
     | ------ | ------------------ |	
-    | Same as BICYCLE_FACILITY above | Same as BICYCLE_FACILITY above |
+    | Bike Lane | A portion of the roadway that has been designated by striping, signage, and pavement markings for the preferential or exclusive use by bicyclists. A bike lane has no physical barrier (bollards, medians, raised curbs, etc) that restrict the encroachment of motorized traffic. Bike lanes are traditionally located on the right-hand side of the street, but can be located on the left-hand side of the street in specific situations. Bike lanes typically run in the same direction as traffic. See Bike Lane - Contraflow below for other configurations. | | |
+    | Bike Lane - Buffered | Similar in every way to a bike lane, but are typically wider, and are separated from traffic by two wide stripes, as opposed to the single stripe of conventional bike lanes. | |
+    | Bike Lane - Climbing | Climbing Bike Lanes are installed on steep roads going up hill in order to allow cyclists to climb the hill at their own pace, and without traffic intereference. In most cases where climbing bike lanes exist, only a sharrow is used in the down-hill direction. In cases where climbing bike lanes and sharrows are present, mark the bicycle facility as a climbing lane (see South Lamar between Barton Springs and Treadwell for an example). | |
+	| Bike Lane - Painted | Painted Bike Lanes are usually found at intersections, and the paint is meant to highlight the location of cyclists on the road. | |
+	| Bike Lane - Contraflow | Contraflow bike lanes are installed on low-traffic corridors necessary for the connectivity of a particular bicycle route (see N Lamar Service Rd between 5th and 3rd for an example) | |
+	| Bike Lane - Protected One-Way | An exclusive facility that combines the user experience of a separated path with the on-street infrastructure of a conventional bike lane. A protected bicycle lane is physically separated from motor vehicle traffic and distinct from the sidewalk. Protected bicycle lanes  may be at street level, at sidewalk level, or at an intermediate height.  | |
+	| Bike Lane - Protected Two-Way |An exclusive facility that combines the user experience of a separated path with the on-street infrastructure of a conventional bike lane. A protected bicycle lane is physically separated from motor vehicle traffic and distinct from the sidewalk. Protected bicycle lanes may be at street level, at sidewalk level, or at an intermediate height.   | |
+	| Bike Lane - Removed | Bike lanes that have been removed. _check with Active Transportation for more detailed description._ | |
+	| Bike Lane - Suggested | Bike lanes that have been suggested by citizens. _check with Active Transportation for more detailed description._ | |
+	| Bike Lane - wParking | Bike Lanes where parking is allowed (see Lost Creek Boulevard) | |
+	| Neighborhood Bikeway | The following are the recommended speed and volume targets (2014): Speeds: the 85th percentile speed should be managed to be at 25 mph or less, with 20 mph as the preferred speed. Volumes: motor vehicle volumes should be managed to be under 1500 vehicles per day, with up to 3000 vehicles per day allowed in limited sections of the corridor. Additionally, quiet streets must have signage and sharrows. _Check with Active Transportation to see if definition has been updated recently._ | |
+	| Sharrows | Street markings placed in the travel lane to indicate where people should preferably cycle. | |
+	| Wide Shoulder | A shoulder can accommodate bicyclists if it is adequate in width (~10 ft min) | |
+	| Wide Curb Lane | A wide curb lane is 14'+ outside lane, typically along TXDOT highway projects. | |
+	| Trail - Paved | Paths physically separated from motorized vehicular traffic by an open space or barrier and are located either within the road right-of-way, or accomodated in another way, such as parkland. Paved Trails are shared by multiple users, and may also be known as Urban Trails or Shared Use Path, depending on jurisdiction. | |
+	| Trail - Unpaved | Crushed granite trails that are typically ADA-accessible | |
+	| Bridge | Bridges connect facilities across natural barriers, such as creeks. Bridges are only attributed as such when they connect off-street facilities, such as paved and unpaved trails. It is not necessary to designate roadway bridges, such as the Ann Richards Bridge. | |
+	
+	_NOTE: Will include a 3rd column with either a screenshot or a link to examples of each facility type._
 
+* REC_BICYCLE_FACILITY_WIDTH: Recommended bicycle facility width.	
 * REC_BICYCLE_AAANETWORK: All Ages and Abilities Network, as adopted by or proposed to Austin City Council.  
 	
 	| Domain | Domain Description |
@@ -351,6 +417,47 @@
     | CouncilAdopted | AAA Facility adopted by Austin City Council |
 	| CouncilAdoptedAltAlignment | AAA Facility alternate alignment adopted by Austin City Council |
 	| Proposed | AAA Facility proposed to Austin City Council |
+
+* REC_OUTSIDE_TURN_LANE_WIDTH: Recommended turn lane width, if present.
+* REC_PARKING: Recommended Parking Type.
+
+	| Domain | Domain Description |
+	| ------ | ------------------ |	
+    | Parallel | Parallel parking |
+    | Angled Head-in | Angled head-in parking |
+    | Angled Back-in | Angled back-in parking |
+	| Head-In | Head-in parking |
+	| None | None |
+	
+* REC_PARKING_WIDTH: Recommended parking width, if present.
+* REC_CURB_TO_CURB: Recommended width from curb to curb, including median.
+* REC_CROSS_SECTION_DETAIL: Recommended cross section, in detail.
+* REC_CROSS_SECTION_GENERAL: Recommended general cross section.
+* REC_SPEED: Recommended design speed/target speed.
+* REC_SIDEWALK_WIDTH: Recommended sidewalk width.
+* REC_PLANTING_ZONE_WIDTH: Recommended planting zone width.
+* REC_BUILDING_SETBACK: recommended building setback from curb.
+* REC_TRANSIT_PRIORITY: Recommended transit priority.
+
+	| Domain | Domain Description |
+	| ------ | ------------------ |	
+    | Transit Only Lanes | Transit only lanes |
+    | Transit Signal Priority | Transit signal priority |
+    | Transit Priority | Transit priority |
+	| Premium | Premium |
+	| Commuter | Commuter |
+
+* REC_SIDEWALK_PRIORITY: Recommended sidewalk priority.
+	
+	| Domain | Domain Description |
+	| ------ | ------------------ |	
+    | Very High | Very high |
+    | High | High |
+    | Medium | Medium |
+	| Low | Low |
+	| Very Low | Very Low |
+
+	_NOTE: Move this field up above REC_SIDEWALK_WIDTH._
 	
 * REC_BIKE_PRIORITY: Recommended Bicycle Facility in the All Ages & Abilities Network.
 
@@ -363,8 +470,11 @@
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
-    | Tier 1 | Tier 1 Trails... _grab definition from UTMP._ |
-	| Tier 2 | Tier 2 Trails... _grab definition from UTMP._ |
+    | Tier 1 | Tier 1 Trails |
+	| Tier 2 | Tier 2 Trails |
+
+## Audit
+	
 * CREATED_BY: Automatically filled audit field
 
 * CREATED_DATE: Automatically filled audit field
@@ -373,9 +483,33 @@
 
 * MODIFIED_DATE: Automatically filled audit field
 
-* **URBAN_TRAIL_NETWORK_ID:** ID field imported from the urban.trail.network dataset on MAINT. For more information on this field and how to update it, see Geometry Edits section below.
+## CapMetro
 
-* **URBAN_TRAILS_DATA_SOURCE:** Source for Urban Trail. _Need to update domain to include all current values in urban.trail.network dataset on MAINT._
+* CAP_METRO_2025: Routes included in CapMetro's Connections 2025 plan.
+* C2025_RAPID: Connection 2025's Rapit Transit Routes.
+* C2025_FREQ: Connection 2025's Frequent Transit Routes.
+* C2025_EXPR: Connection 2025's Express Transit Routes.
+* C2025_LOCAL: Connection 2025's Local Transit Routes.
+* C2025_UT: Connection 2025's University of Texas' Transit Routes.
+* C2025_RAIL: Connection 2025's Rail Transit Routes.
+
+## Urban Trails
+
+* URBAN_TRAIL_NETWORK_ID: ID field imported from the Urban Trails Dataset.
+
+* URBAN_TRAILS_DATA_SOURCE: Source for Urban Trails. 
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | UTMP | 2014 Urban Trail Master Plan |
+	| ASMP | Austin Strateig Mobility Plan |
+
+	_NOTE: Need to update domain to include all current values in urban.trail.network dataset on MAINT._
+* URBAN_TRAIL_TYPE: 
+
+	_NOTE: Need definition from Urban Trails Staff._
+
+* LOCATION: Relative location of Urban Trail.
 
 	| Domain | Domain Description |
     | ------ | ------------------ |	
@@ -385,6 +519,11 @@
 	| NEIGHBORHOOD_CONNECTOR| Urban Trail found between neighborhoods, they're typically short |
 	| WITHIN_PARKS | Urban Trail found within parks |
 
-* URBAN_TRAIL_TYPE: _Need definition from Urban Trails Staff._
+## Planning
 
-* LOCATION: Relative location of Urban Trail.
+_NOTE: The following fields were left in the CTN as they were used in the planning process of the ASMP. They may soon be exported to a separate dataset, and removed from the CTN._
+
+* JURISDICTI
+* JURISDIC_1
+* JURISDIC_2
+* IN_ETJ
