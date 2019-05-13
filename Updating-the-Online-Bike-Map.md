@@ -17,7 +17,7 @@ As Austin's bicycle network is updated over time, it is necessary to reflect the
 
 ### Symbolization
 
-The  bike map is symbolized through the [Comprehensive Transportation Network](https://github.com/cityofaustin/atd-geospatial/wiki/CTN-Data-Dictionary) BIKE_LEVEL_OF_COMFORT field. Due to  limitations in ArcGIS Online, the CTN needs to be exported twice with different parameters in order to match the symbology found in the  printed bike map. This will be further explained in the section below.
+The  bike map is symbolized through the [BIKE_LEVEL_OF_COMFORT field in the Comprehensive Transportation Network (CTN)].(https://github.com/cityofaustin/atd-geospatial/wiki/CTN-Data-Dictionary) Due to  limitations in ArcGIS Online, the CTN needs to be exported twice with different parameters in order to match the symbology found in the  printed bike map. This will be further explained in the section below.
 
 
 
