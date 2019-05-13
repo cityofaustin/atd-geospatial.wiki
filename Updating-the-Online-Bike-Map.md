@@ -13,7 +13,7 @@ As Austin's bicycle network is updated over time, it is necessary to reflect the
 
 * The Bike Map Vector Tile Basemap is saved in ArcGIS Online as: [Bike Map Background](https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer)
 
-* The Bike Map Vector Tile Basemap is edited through the [ArcGIS Vector Tile Style Editor](https://developers.arcgis.com/vector-tile-style-editor/c6ab9333d1f147328e9e2b3a13d9f91b/layers#zoom=14&center=-10877167.193448478%2c3540615.521654179%2c102100) (to learn about how to this Basemap was created, click [here]).(https://austingis.bloomfire.com/posts/3389392-creating-custom-vector-tile-basemaps-online-bike-map)
+* The Bike Map Vector Tile Basemap is edited through the [ArcGIS Vector Tile Style Editor](https://developers.arcgis.com/vector-tile-style-editor/c6ab9333d1f147328e9e2b3a13d9f91b/layers#zoom=14&center=-10877167.193448478%2c3540615.521654179%2c102100) (to learn about how to this Basemap was created, click [here](https://austingis.bloomfire.com/posts/3389392-creating-custom-vector-tile-basemaps-online-bike-map)).
 
 ### Symbolization
 
