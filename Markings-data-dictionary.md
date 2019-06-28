@@ -2,10 +2,10 @@
 
 ## Contents
 
-[Markings Long Line](Markings-data-dictionary#Markings-Long-Line)
-[Markings Short Line](Markings-data-dictionary#Markings-Short-Line)
-[Markings Specialty Line](Markings-data-dictionary#Markings-Specialty-Line)
-[Markings Specialty Point](Markings-data-dictionary#Markings-Specialty-Point)
+* [Markings Long Line](Markings-data-dictionary#Markings-Long-Line)  
+* [Markings Short Line](Markings-data-dictionary#Markings-Short-Line)  
+* [Markings Specialty Line](Markings-data-dictionary#Markings-Specialty-Line)  
+* [Markings Specialty Point](Markings-data-dictionary#Markings-Specialty-Point)  
 
 ## Markings Long Line
 
