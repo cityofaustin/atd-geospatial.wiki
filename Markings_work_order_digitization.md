@@ -2,17 +2,17 @@
 
 ## Contents
 
-* [Resources needed](Digitizing_markings_work_orders#resources-needed)
-* [Creating an issue in GitHub](Digitizing_markings_work_orders#Creating-an-issue-in-GitHub)
-  * [When submitting a ticket](Digitizing_markings_work_orders#When-submitting-a-ticket)
-  * [Finishing the ticket](Digitizing_markings_work_orders#Finishing-the-ticket)
-* [Digitizing the work order](Digitizing_markings_work_orders#Digitizing-the-work-order)
-  * [Creating new features](Digitizing_markings_work_orders#Creating-new-features)
-  * [Modifying existing features](Digitizing_markings_work_orders#Modifying-existing-features)
-  * [Finishing work order in Data Tracker](Digitizing_markings_work_orders#Finishing-work-order-in-Data-Tracker)
-* [Things to look out for](Digitizing_markings_work_orders#Things-to-look-out-for)
-  * [Geocoding](Digitizing_markings_work_orders#Geocoding)
-  * [Attribute Assistant](Digitizing_markings_work_orders#Attribute-Assistant)
+* [Resources needed](Markings_work_order_digitization#resources-needed)
+* [Creating an issue in GitHub](Markings_work_order_digitization#Creating-an-issue-in-GitHub)
+  * [When submitting a ticket](Markings_work_order_digitization#When-submitting-a-ticket)
+  * [Finishing the ticket](Markings_work_order_digitization#Finishing-the-ticket)
+* [Digitizing the work order](Markings_work_order_digitization#Digitizing-the-work-order)
+  * [Creating new features](Markings_work_order_digitization#Creating-new-features)
+  * [Modifying existing features](Markings_work_order_digitization#Modifying-existing-features)
+  * [Finishing work order in Data Tracker](Markings_work_order_digitization#Finishing-work-order-in-Data-Tracker)
+* [Things to look out for](Markings_work_order_digitization#Things-to-look-out-for)
+  * [Geocoding](Markings_work_order_digitization#Geocoding)
+  * [Attribute Assistant](Markings_work_order_digitization#Attribute-Assistant)
 
 ## Resources needed
 
