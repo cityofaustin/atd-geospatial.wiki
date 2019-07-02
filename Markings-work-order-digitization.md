@@ -2,17 +2,17 @@
 
 ## Contents
 
-* [Resources needed](Markings_work_order_digitization#resources-needed)
-* [Creating an issue in GitHub](Markings_work_order_digitization#Creating-an-issue-in-GitHub)
-  * [When submitting a ticket](Markings_work_order_digitization#When-submitting-a-ticket)
-  * [Finishing the ticket](Markings_work_order_digitization#Finishing-the-ticket)
-* [Digitizing the work order](Markings_work_order_digitization#Digitizing-the-work-order)
-  * [Creating new features](Markings_work_order_digitization#Creating-new-features)
-  * [Modifying existing features](Markings_work_order_digitization#Modifying-existing-features)
-  * [Finishing work order in Data Tracker](Markings_work_order_digitization#Finishing-work-order-in-Data-Tracker)
-* [Things to look out for](Markings_work_order_digitization#Things-to-look-out-for)
-  * [Geocoding](Markings_work_order_digitization#Geocoding)
-  * [Attribute Assistant](Markings_work_order_digitization#Attribute-Assistant)
+* [Resources needed](Markings-work-order-digitization#resources-needed)
+* [Creating an issue in GitHub](Markings-work-order-digitization#Creating-an-issue-in-GitHub)
+  * [When submitting a ticket](Markings-work-order-digitization#When-submitting-a-ticket)
+  * [Finishing the ticket](Markings-work-order-digitization#Finishing-the-ticket)
+* [Digitizing the work order](Markings-work-order-digitization#Digitizing-the-work-order)
+  * [Creating new features](Markings-work-order-digitization#Creating-new-features)
+  * [Modifying existing features](Markings-work-order-digitization#Modifying-existing-features)
+  * [Finishing work order in Data Tracker](Markings-work-order-digitization#Finishing-work-order-in-Data-Tracker)
+* [Things to look out for](Markings-work-order-digitization#Things-to-look-out-for)
+  * [Geocoding](Markings-work-order-digitization#Geocoding)
+  * [Attribute Assistant](Markings-work-order-digitization#Attribute-Assistant)
 
 ## Resources needed
 
@@ -23,7 +23,7 @@
 * City of Austin ArcGIS Online account
 * Nearmap toolbar add-in and Nearmap imagery
 * Markings_Digitizing_Assets_ATTRIBUTE_ASSISTANT_MAINT.mxd (Need ArcGIS v10.5 as of the time of writing this), which can be found in G:\ATD\ATD_GIS\DATA_COLLECTION\Markings_Digitizing_Assets
-* [Data Dictionary] to answer any questions about what a field is used for.
+* [[Markings data dictionary]] to answer any questions about what a field is used for.
 
 Access the Data Tracker website here: <http://transportation.austintexas.io/data-tracker/#home/work-orders-markings/markings/>
 That link will take you to the main page for Markings work orders which defaults to the "Need To Be Issued" tab. All of the GIS work to be done is under the "GIS QA" tab on that same row which is highlighted with a red box in the following image.
@@ -98,7 +98,8 @@ When placing new features, the following fields need to have data added to them:
 | SIGNAL_INTERSECTION | Yes or No. Sometimes this does not get triggered correctly. |
 | OTHER_AREA | Yes or No |
 | SCHOOL | Yes or No |
-| LOCATION_STATUS | Domain Dropdown (usually setting to Active) |
+| LOCATION_STATUS | Domain dropdown (setting as Active) |
+| MATERIAL | Domain dropdown (almost everything except for Curbs is Preformed Thermoplastic) |
 | COLOR | Domain dropdown (make sure it is the correct color) |
 | DIRECTION | Cardinal direction feature is from intersection |
 | INSTALL_DATE | Date that it was installed; pulled from work order |
@@ -115,7 +116,7 @@ The following are fields to check to make sure they are up to date:
 
 | Field name | Type |
 |------------|------|
-| LOCATION_STATUS | Domain Dropdown (usually setting to Active) |
+| LOCATION_STATUS | Domain dropdown (usually setting to Active) |
 | COLOR | Domain dropdown (make sure it is the correct color) |
 | DIRECTION | Cardinal direction feature is from intersection |
 | INSTALL_DATE | Date that it was installed; pulled from work order |
@@ -135,7 +136,7 @@ For the SCHOOL field, the initial calculation for a "Yes" value was done at a se
 
 ### Finishing work order in Data Tracker
 
-After all points and lines have been created or updated, the last step is to add the street segments that work was completed on to the work order. This is easier if it is just short line or specialty markings, but it can be harder if long line is involved. In that case, you at times have to measure striping to see how far they may have gone doing long line features. Remember that a double yellow consists of 2 parallel stripes. The place you add is the Edit GIS button. When you click that it brings you to the following screen:
+Before moving on, do not forget to __save your edits__. Found it best to save before finishing the work order because if the save messes up you are able to easily go back and redo the work. After all points and lines have been created or updated, the last step is to add the street segments that work was completed on to the work order. This is easier if it is just short line or specialty markings, but it can be harder if long line is involved. In that case, you at times have to measure striping to see how far they may have gone doing long line features. Remember that a double yellow consists of 2 parallel stripes. The place you add is the Edit GIS button. When you click that it brings you to the following screen:
 
 [[/images/EditGIS.png]]
 
@@ -143,7 +144,7 @@ You will enter the street segments work was completed on under Street Segment ID
 
 [[/images/Street_Segment_ID.png]]
 
-After each segment has been entered, the final step is to click the GIS Q/A Complete drop down, select Yes, and then press the Submit button. This will finalize the GIS portion of the Markings work order and will move it to the next phase of Final Review which is done by the Markings Team.
+After each segment has been entered, the final step is to click the GIS Q/A Complete drop down, select Yes, and then press the Submit button. This will finalize the GIS portion of the Markings work order and will move it to the next phase of Final Review which is done by the Markings Team. When you press Submit, it will take you back to the main page for that work order. You will be able to confirm it is in Final Review on the page as the color and text of the status will have changed to a green color and say "FINAL REVIEW".
 
 ## Things to look out for
 
@@ -160,3 +161,9 @@ Lastly, there will be times when an intersection is given, but does not exist. A
 ### Attribute Assistant
 
 In some cases Attribute Assistant will pull an intersection ID from an intersection point that is in no way connected to the road segment that feature is placed on. This is because the Intersection ID is pulled from the nearest neighbor. In that case, it is important to pay attention to the Thiessen polygon feature that was created from the intersection points to show the closest location. (Description of the tool can be found [here](https://desktop.arcgis.com/en/arcmap/10.5/tools/analysis-toolbox/create-thiessen-polygons.htm).) A visual showing a location where this could happen is shown below:
+
+[[/images/thiessen_intersections.png]]
+
+In this example image, If any feature were to be placed along the E Stassney Ln segments of 3261182, 3261193, 3261198, or 3261201, it would have an Intersection ID that is not from either intersection along E Stassney Ln and is instead off of Battle Bend Blvd which is located to the north.
+
+Another issue with Attribute Assistant is that it does not automatically fill in Yes or No in the OTHER_AREA or SCHOOL fields even though it is set to calculate those values. Never got around to looking into it, but you will need to assign Yes or No to those two fields. An explanation of what the different fields are for can be found on the [[Data dictionary|Markings data dictionary]]
