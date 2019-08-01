@@ -106,6 +106,8 @@ When placing new features, the following fields need to have data added to them:
 
 Sometimes the features are visible in the nearmap imagery and can be easily digitized. Other times, there is a long stretch of work done after the latest nearmap imagery and you can either guess at the location of the features or georeference the plans if there are enough new features to make it worthwhile.
 
+The four Yes or No fields are unique in that three of the fields (CBD, SIGNAL_INTERSECTION, and SCHOOL) control what goes into the fourth field (OTHER_AREA). If any of CBD, SIGNAL_INTERSECTION, or SCHOOL are set to Yes, then OTHER_AREA would be set to No. If all of CBD, SIGNAL_INTERSECTION, or SCHOOL are set to No, then OTHER_AREA would be set to Yes.
+
 ### Modifying existing features
 
 In the case of this work order, there is a crosswalk changing from a traverse (which is a grey line) to a continental crosswalk (which is close to orchid in color). In this case, it is as simple as selecting the feature and in the attributes window highlighting the subtype, clicking the `[...]` button, and selecting the appropriate type (being Continental here).
