@@ -2,6 +2,7 @@
 
 ## Contents
 
+* [Version editing](Markings-work-order-digitization#version-editing)
 * [Resources needed](Markings-work-order-digitization#resources-needed)
 * [Creating an issue in GitHub](Markings-work-order-digitization#Creating-an-issue-in-GitHub)
   * [When submitting a ticket](Markings-work-order-digitization#When-submitting-a-ticket)
@@ -13,6 +14,16 @@
 * [Things to look out for](Markings-work-order-digitization#Things-to-look-out-for)
   * [Geocoding](Markings-work-order-digitization#Geocoding)
   * [Attribute Assistant](Markings-work-order-digitization#Attribute-Assistant)
+
+## Version Editing
+* The version ATD_ADMIN.ATD_Markings has been created, and it is under this version that individuals will work in separate versions while digitizing markings.
+* All attribution (except markings_ID) will now happen in ATD_ADMIN.AD_Markings
+   * 	Edits are then reconciled and posted to ATD_ADMIN.ATD_Markings
+   * 	Edits are then reconciled and posted to _DEFAULT_
+
+### Changes to Attribute Assistant ID Generation ###
+
+Since the edits now happen in a version, the rules of Attribute Assistant related to ID Generation cannot run   `on-create` anymore, and it has been changed to run on `manual`. Once edits are posted to _DEFAULT_, the editor will need to enter an edit session, select all records recently created and run Attribute Assistant manually. This ensures that new features get assigned an ID correctly, regardless of which version the edits happen in. 
 
 ## Resources needed
 
