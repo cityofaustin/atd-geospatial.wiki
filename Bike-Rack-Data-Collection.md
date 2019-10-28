@@ -1,12 +1,12 @@
 ## Contents ##
 * [Field Collecting](Bike-Rack-Data-Collection#Field-Collecting)
     * [Logging in to ArcGIS Collector](Bike-Rack-Data-Collection#Logging-into-ArcGIS-Collector)
-    * [Opening map](Bike-Rack-DataCollection#Opening-map)
-    * [Collecting points](Bike-Rack-DataCollection#Collecting-points)
-    * [Recording attributes](Bike-Rack-DataCollection#Recording-attributes)
-    * [Attaching photos](Bike-Rack-DataCollection#Attaching-photos)
-    * [Editing data](Bike-Rack-DataCollection#Editing-data)
-* [Data Management (Desktop)](Bike-Rack-DataCollection#Data-Management)
+    * [Opening map](Bike-Rack-Data-Collection#Opening-map)
+    * [Collecting points](Bike-Rack-Data-Collection#Collecting-points)
+    * [Recording attributes](Bike-Rack-Data-Collection#Recording-attributes)
+    * [Attaching photos](Bike-Rack-Data-Collection#Attaching-photos)
+    * [Editing data](Bike-Rack-Data-Collection#Editing-data)
+* [Data Management (Desktop)](Bike-Rack-Data-Collection#Data-Management)
     * Logging into ArcGIS Online
     * Opening map
     * QA-ing map
