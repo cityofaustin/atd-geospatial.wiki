@@ -1,6 +1,6 @@
 ## Bike Map Basics 
 
-As Austin's bicycle network is updated over time, it is necessary to reflect these changes in the City of Austin's online  bike map. Instructions for how to update the data can be found [here](https://github.com/cityofaustin/atd-geospatial/wiki/Active-Transportattion-and-Urban-Trails-edits-to-the-CTN). This document contains instructions on how to bring these updates onto the online bike map.
+As Austin's bicycle network is updated over time, it is necessary to reflect these changes in the City of Austin's online  bike map. Instructions for how to update the data can be found [here.](https://github.com/cityofaustin/atd-geospatial/wiki/Active-Transportattion-and-Urban-Trails-edits-to-the-CTN) This document contains instructions on how to bring these updates onto the online bike map.
 
 ### Bike Map Components
 * The map application is saved in ArcGIS Online as: [Austin Bike Map - Web Version](http://austin.maps.arcgis.com/apps/webappviewer/index.html?id=c7fecf32a2d946fabdf062285d58d40c)
@@ -9,7 +9,7 @@ As Austin's bicycle network is updated over time, it is necessary to reflect the
 
 * The  Feature Service is saved in ArcGIS Online as: [Austin_Bike_Map](http://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/Austin_Bike_Map/FeatureServer)
 
-* The map that overrides the Feature Service is saved here: ...\ATD_GIS\Active_Transportation\BikeMap_OnlineVersion_Publish_2
+* The map that overrides the Feature Service is saved here: `...\ATD_GIS\Active_Transportation\BikeMap_OnlineVersion_Publish_2`
 
 * The Bike Map Vector Tile Basemap is saved in ArcGIS Online as: [Bike Map Background](https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer)
 
