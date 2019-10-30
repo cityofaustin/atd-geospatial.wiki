@@ -4,7 +4,9 @@ The Public Information Office (PIO) submits requests to update the Affordable Pa
 ## Digitization ##
 
 The feature class  lives in MAINT as `ATD_ADMIN.affordable_parking_garages` 
+
 The mxd is in G: `ATD_GIS\Parking_Enf_Mgmt\Affordable_Parking_Program\APP_simplified.mxd`
+
 The feature service in AGOL is: `Affordable_Parking_Program\APP_garage_simplified`
 
 #### Edit setup: ####
