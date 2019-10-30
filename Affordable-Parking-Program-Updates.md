@@ -1,5 +1,5 @@
 ## Basics ##
-The Public Information Office submits requests to update the Affordable Parking Program AGOL Webapp from time to time to reflectnew garage additions or changes of information. The update includes editing the garages feature class in MAINT and overwriting the service in AGOL; as well as updating the HTML/CSS of the webapp's sidebar with the new information and linking to each garage.
+The Public Information Office (PIO) submits requests to update the Affordable Parking Program AGOL Webapp from time to time to reflect new garage additions or changes of information. The update includes editing the garages feature class in MAINT and overwriting the service in AGOL; as well as updating the HTML/CSS of the webapp's sidebar with the new information and linking to each garage.
 
 ## Digitization ##
 
@@ -40,3 +40,10 @@ Each garage that you edit or add has the following template code:
 			<span class="info" style="padding-bottom: 10px">contact Christina Murray with Premier Parking at 512.536.1145 or <a class="link" href="mailto:premieraustin@premierparking.com"><b>premieraustin@premierparking.com</b></a></span>
 	</div>	
 ```
+Copy the above template and add it at the bottom of the list, updating the info as necessary. In the link to the building, replace the number at the end to match the new building's ID: `...find=ID"`. Make sure to maintain proper nesting, indentation and line breaks in the code. 
+Test the html.
+Paste the new html code into the List of Garages info widget in the header of the webapp.
+
+### QAQC ###
+
+After updating the html in the webapp, check your work on the [Affordable Parking Garage Webapp.](https://austin.maps.arcgis.com/apps/webappviewer/index.html?id=6357fb0a495b48e3bc07640c32e6c5fa)
