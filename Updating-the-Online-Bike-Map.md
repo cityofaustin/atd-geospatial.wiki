@@ -51,7 +51,7 @@ The  bike map is symbolized through the [BIKE_LEVEL_OF_COMFORT field in the Comp
      - FULL_STREET_NAME
      - BIKE_LEVEL_OF_COMFORT
 
-   - **Today's Date:** Enter today's date in MMDDYYYY format
+   - **Today's Date:** Enter today's date in YYYYMMDD format
 
    - **SQL Expression:**  As mentioned above, due to symbology limitations of ArcGIS Online, it  is not possible to match the symbology of the printed map in a single  feature, so the online bike map uses 2 layers to draw the map: one  contains all on-street infrastructure as well as the top of all trails,  and the second contains the background color for High Comfort Paved and  Unpaved Trails. The tool automatically creates two separate layers using  the following SQL:
 
