@@ -1,7 +1,7 @@
 CIP Digitization Rules
 
 ### Background ###
-Each fiscal year, ATD has several Capital Improvement Projects that need to be mapped. DTS GIS staff typically receive an excel file with the geographic bounds of the projects to be mapped, along with the Sub Project ID and Sub Project Name. ATD CIPs live in `ATD_ADMIN.atd_cip_poly` in MAINT, and geodatapusher updates them to DataMart periodically.
+Each fiscal year, ATD has several Capital Improvement Projects that need to be mapped. DTS GIS staff typically receive an excel file with the geographic bounds of the projects to be mapped, along with the Sub Project ID and Sub Project Name. ATD CIPs live in `ATD_ADMIN.atd_cip_poly` in the `ATD_ADMIN.Strucure` dataset MAINT, and geodatapusher updates them to DataMart periodically.
 
 ### Digitization ###
 It is recommended that the projects are initially digitized in a line feature class that traces the street centerline and then buffered to the appropriate width, according to the below specs:
