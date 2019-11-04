@@ -6,11 +6,6 @@
     * [Recording attributes](Bike-Rack-Data-Collection#Recording-attributes)
     * [Attaching photos](Bike-Rack-Data-Collection#Attaching-photos)
     * [Editing data](Bike-Rack-Data-Collection#Editing-data)
-* [Data Management (Desktop)](Bike-Rack-Data-Collection#Data-Management)
-    * Logging into ArcGIS Online
-    * Opening map
-    * QA-ing map
-    * Saving edits
 
 ## Field Collecting ##
 ### Logging into ArcGIS Collector ###
@@ -63,5 +58,4 @@ To edit existing data tap the point on the map and confirm it has been selected.
 
 ![edit existing data](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/bike-racks/tablet_10_switch_selection.jpg)
 
-## Data Management ##
 
