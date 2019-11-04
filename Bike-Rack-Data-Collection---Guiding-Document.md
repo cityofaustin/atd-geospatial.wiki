@@ -2,7 +2,7 @@
 ## Background ##
 
 ### Phase 1: Initial data gathering ###
-The first phase was by active transportation, and it consisted of  compiling existing bike rack data by searching old archives and selecting the location of new bike racks to install on Congress Avenue between Lady Bird Lake and the Capitol. The data has been QA-ed and published to ArcGIS Online.
+The first phase was undertaken by active transportation, and it consisted of  compiling existing bike rack data by searching old archives and selecting the location of new bike racks to install on Congress Avenue between Lady Bird Lake and the Capitol. The data has been QA-ed and published to ArcGIS Online.
 
 ## Current work  ##
 
@@ -24,5 +24,4 @@ Staff will edit existing data and add new points and fill in every attribute on 
 ### Phase 4: Installation and Maintenance ###
 
 Once all the data has been collected, maintenance and installations work orders can be sent.
-_Note: at this point, edit permissions to the data will change, and staff will only be able to edit attributes of existing data. (as all bike racks in the central city will be mapped by this point (if PE starts installing/maintaining bike racks ahead of a full data collection, then they may only work on bike racks that have already been collected))._
-
+Maintenance and new installation work orders can come from Active Transportation (they in turn receive requests from 311), and Parking Enforcement can issue their own work orders to maintain existing bike racks.
