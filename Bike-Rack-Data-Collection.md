@@ -61,7 +61,7 @@ Once the attributes are collected, go back to the map view and make sure the poi
 
 To edit existing data tap the point on the map and confirm it has been selected. You can click on the bike rack at the bottom to view and edits its attributes:
 
-1[edit existing data](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/bike-racks/tablet_10_switch_selection.jpg)
+![edit existing data](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/bike-racks/tablet_10_switch_selection.jpg)
 
 ## Data Management ##
 
