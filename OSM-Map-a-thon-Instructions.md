@@ -1,6 +1,6 @@
 ## Tagging bicycle facilities ##
 
-	| Bike Facility                 | Facility Description                             | Image     | OSM Tag |
+| Bike Facility                 | Facility Description                             | Image     | OSM Tag |
   | ----------------------------- | ------------------------------------------------------------ | ---- | ------- |
   | Bike Lane                     | A portion of the roadway that has been designated by striping, signage, and pavement markings for the preferential or exclusive use by bicyclists. A bike lane has no physical barrier (bollards, medians, raised curbs, etc.,) that restrict the encroachment of motorized traffic. Bike lanes are traditionally located on the right-hand side of the street, but can be located on the left-hand side of the street in specific situations. Bike lanes typically run in the same direction as traffic. See Bike Lane - Contraflow below for other configurations. | y | cycleway = lane (both sides) OR<br/>cycleway:[right/left] = lane (one side)<br/> |
   | Bike Lane - Buffered          | Similar in every way to a bike lane, but are typically wider, and are separated from traffic by two wide stripes, as opposed to the single stripe of conventional bike lanes. | y | cycleway = buffered_lane <br/>(both sides)  OR<br/>cycleway:[right/left] = lane AND cycleway:[right/left]:buffer = yes (one side) |
