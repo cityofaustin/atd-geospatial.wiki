@@ -3,17 +3,25 @@
 ### Bike Lane ###
 ![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane.PNG)
 
-|  Description           | OSM Tag |
-| ---------------------- |  ------ |
+|  Description   | OSM Tag |
+| -------------- |  ------ |
 | A portion of the roadway that has been designated by striping, signage, and pavement markings for the preferential or exclusive use by bicyclists. A bike lane has no physical barrier (bollards, medians, raised curbs, etc.,) that restrict the encroachment of motorized traffic. Bike lanes are traditionally located on the right-hand side of the street, but can be located on the left-hand side of the street in specific situations. Bike lanes typically run in the same direction as traffic. See Bike Lane - Contraflow below for other configurations. | cycleway = lane (both sides) OR<br/>cycleway:[right/left] = lane (one side)<br/> |
 
-| Bike Facility                 |  Description           | OSM Tag |
-| ----------------------------- | ------------------------------------- |  ---------- |
-| Bike Lane - Buffered          | Similar in every way to a bike lane, but are typically wider, and are separated from traffic by two wide stripes, as opposed to the single stripe of conventional bike lanes.| cycleway = buffered_lane <br/>(both sides)  OR<br/>cycleway:[right/left] = lane AND cycleway:[right/left]:buffer = yes (one side) |
+### Bike Lane - Buffered ###
 
-| Bike Facility                 | Description           | OSM Tag |
-| ----------------------------- | ------------------------------------- |  ---------- |
-| Bike Lane - Climbing          | Climbing Bike Lanes are installed on steep roads going up hill in order to allow cyclists to climb the hill at their own pace, and without traffic interference. In most cases where climbing bike lanes exist, only a sharrow is used in the down-hill direction. In cases where climbing bike lanes and sharrows are present, mark the bicycle facility as a climbing lane (see South Lamar between Barton Springs and Treadwell for an example). | y | cycleway:[right/left] = lane (one side)<br/> |
+![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane%20-%20Buffered.PNG)
+
+|  Description   | OSM Tag |
+| -------------- |  ------ |
+| Similar in every way to a bike lane, but are typically wider, and are separated from traffic by two wide stripes, as opposed to the single stripe of conventional bike lanes.| cycleway = buffered_lane <br/>(both sides)  OR<br/>cycleway:[right/left] = lane AND cycleway:[right/left]:buffer = yes (one side) |
+
+### Bike Lane - Climbing ###
+
+![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane%20-%20Climbing.PNG)
+
+|  Description   | OSM Tag |
+| -------------- |  ------ |
+ | Climbing Bike Lanes are installed on steep roads going up hill in order to allow cyclists to climb the hill at their own pace, and without traffic interference. In most cases where climbing bike lanes exist, only a sharrow is used in the down-hill direction. In cases where climbing bike lanes and sharrows are present, mark the bicycle facility as a climbing lane (see South Lamar between Barton Springs and Treadwell for an example).| cycleway:[right/left] = lane (one side)<br/> |
 
 
 | Bike Facility                 |  Description           | OSM Tag |
