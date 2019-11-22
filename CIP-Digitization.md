@@ -8,7 +8,7 @@ It is recommended that the projects are initially digitized in a line feature cl
 
 | Project Type | Buffer Distance | Length |
 | ------------- | ------------ |------------ |
-| Single Road | 50 ft from centerline | From excel doc |
+| Single Road | 50 ft from centerline | 350 ft |
 | Intersection - main road | 50 ft from centerline | 350 ft |
 | Intersection - side road | 50 ft from centerline | 150 ft |
 
