@@ -38,3 +38,12 @@ Use the `CROSS_SECTION_GENERAL` and `CROSS_SECTION_DETAIL` fields to fill in the
 	T-T-CTL-T-T = 5U (4 travel lanes with a center turn lane)
 	
 	T-T-CL-T-T = 4U (4 travel lanes) CL = Centerline
+
+* **LINE_TYPE:** Location of the line in the network
+
+	| Domain | Domain Description |
+    | ------ | ------------------ |	
+    | On-Street | Roadways |
+    | Off-Street | Trails, transit |
+    | Off-Street Connector | Connects off-street facilities with on-street facilities |
+    | Street Crossing | Shows off-street facilities' continuity across streets |
