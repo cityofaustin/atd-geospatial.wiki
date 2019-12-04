@@ -1,5 +1,5 @@
 # Table of Contents: #
-* [OSM street orientation](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#osm-street-orientation)
+* [OSM Basics](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#osm-basics)
 * [Bike Lane](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lanehttps://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane)
 * [Bike Lane - Buffered](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---buffered)
 * [Bike Lane - Climbing](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---climbing)
@@ -14,9 +14,22 @@
 * [Number of Lanes](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#number-of-lanes)
 * [Speed Limits](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#speed-limits)
 
-# OSM street orientation #
+# OSM basics #
+
+### What we're editing ###
+In this map-a-thon, we're updating tags to existing on- and off-street segments in OSM to reflect the most up-to-date data on Bicycle Facilities, Number of Lanes and Speed Limits. People for Bikes uses this data to run the Bike Network Analysis, which helps cities evaluate how well it connects people to goods and services via bicycle. The only tags we'll edit/add during the map-a-thon are:
+* cycleway
+* lanes
+* speed limit
+
+__NOTE:__ If you are an experienced OSM editor and would like to digitize new segments, talk to Alan after the intro presentation.
+
+### Orientation ###
 OSM uses left and right to reference the side of a road that has a particular characteristic. It is NOT related to the direction of travel. The left/right designation is always in reference to the direction that the line is drawn, which is indicated in OSM by an arrow on the line, as shown at right
 ![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/osm_orientation.PNG)
+
+### View all tags ###
+When you select a street segment to update its tags, make sure to expand the `All tags` link. This will show you all the tags that apply to that road.
 # Tagging bicycle facilities #
 ### Bike Lane ###
 ![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane.PNG)
