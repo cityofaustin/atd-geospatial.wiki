@@ -1,5 +1,5 @@
 # Table of Contents: #
-
+* [OSM street orientation](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#osm-street-orientation)
 * [Bike Lane](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lanehttps://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane)
 * [Bike Lane - Buffered](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---buffered)
 * [Bike Lane - Climbing](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---climbing)
@@ -96,6 +96,8 @@ OSM uses left and right to reference the side of a road that has a particular ch
 | -------------- |  ------ |
 | Street markings placed in the travel lane to indicate where people should preferably cycle. | `cycleway = shared_lane`(both sides) OR `cycleway:[right/left] = shared_lane` (one side) |
 
+### OSM Buffered Bike Lane example ###
+![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane%20-%20Buffered%20OSM-spec.PNG)
 # Number of Lanes #
 Use the `Number of Lanes` field in the reference map to fill in this information in OSM. Make sure to check every segment individually - the number of lanes on a road may change at any point to make room for turn lanes, or when the road narrows or widens.
 
