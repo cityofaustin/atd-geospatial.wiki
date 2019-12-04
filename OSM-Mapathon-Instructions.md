@@ -13,6 +13,9 @@
 * [Number of Lanes](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#number-of-lanes)
 * [Speed Limits](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#speed-limits)
 
+# OSM street orientation #
+OSM uses left and right to reference the side of a road that has a particular characteristic. It is NOT related to the direction of travel. The left/right designation is always in reference to the direction that the line is drawn, which is indicated in OSM by an arrow on the line, as shown at right
+![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/osm_orientation.PNG)
 # Tagging bicycle facilities #
 ### Bike Lane ###
 ![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane.PNG)
