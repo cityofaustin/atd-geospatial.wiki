@@ -1,4 +1,13 @@
 # Tagging bicycle facilities #
+* [Bike Lane](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lanehttps://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane)
+* [Bike Lane - Buffered](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---buffered)
+* [Bike Lane - Climbing](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---climbing)
+* [Bike Lane - Painted](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---painted)
+* [Bike Lane - Contraflow](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---contraflow)
+* [Bike Lane - Protected One-way](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---protected-one-way)
+* [Bike Lane - Protected Two-way](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---protected-two-way)
+* [Trail - Paved](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#trail---paved)
+* [ Trail - Unpaved](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#trail---unpaved)
 
 ### Bike Lane ###
 ![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane.PNG)
@@ -71,14 +80,7 @@
 | -------------- |  ------ |
 | Crushed granite trails that are typically ADA-accessible.| `highway = cycleway surface = dirt` |
 
-### Neighborhood Bikeway ###
-
-
-|  Description   | OSM Tag |
-| -------------- |  ------ |
-| The following are the recommended speed and volume targets (2014): Speeds: the 85th percentile speed should be managed to be at 25 mph or less, with 20 mph as the preferred speed. Volumes: motor vehicle volumes should be managed to be under 1500 vehicles per day, with up to 3000 vehicles per day allowed in limited sections of the corridor. Additionally, quiet streets must have signage and sharrows. |      |  
-
-### Sharrows ###
+### Sharrows, Shared Lane, Neighborhood Bikeway ###
 
 ![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Sharrow.PNG)
 
