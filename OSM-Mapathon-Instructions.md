@@ -1,4 +1,3 @@
-# Tagging bicycle facilities #
 * [Bike Lane](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lanehttps://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane)
 * [Bike Lane - Buffered](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---buffered)
 * [Bike Lane - Climbing](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---climbing)
@@ -7,8 +6,10 @@
 * [Bike Lane - Protected One-way](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---protected-one-way)
 * [Bike Lane - Protected Two-way](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#bike-lane---protected-two-way)
 * [Trail - Paved](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#trail---paved)
-* [ Trail - Unpaved](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#trail---unpaved)
+* [Trail - Unpaved](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#trail---unpaved)
+* [Sharrows, Shared Lanes, Neighborhood Bikeways](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#sharrows-shared-lane-neighborhood-bikeway)
 
+# Tagging bicycle facilities #
 ### Bike Lane ###
 ![](https://github.com/cityofaustin/atd-geospatial/blob/master/wiki-images/osm-mapathon/Bike%20Lane.PNG)
 
@@ -87,3 +88,11 @@
 |  Description   | OSM Tag |
 | -------------- |  ------ |
 | Street markings placed in the travel lane to indicate where people should preferably cycle. | `cycleway = shared_lane`(both sides) OR `cycleway:[right/left] = shared_lane` (one side) |
+
+# Number of Lanes #
+Use the `Number of Lanes` field in the reference map to fill in this information in OSM. Make sure to check every segment individually - the number of lanes on a road may change at any point to make room for turn lanes, or when the road narrows or widens.
+
+# Speed Limits #
+
+Use the `Speed Limit` field in the reference map to fill in this information in OSM. OSM measures speed in __kilometers__ by default, so you'll need to add mph to ensure the speed limit is recorded accurately: `25 mph`.
+Make sure to check every segment individually - speed limits may change at any point and it is not always wise to assume the same speed limit through an entire road. If a street on the reference map is missing speed limit data, you may check on Google Streetview for speed limit signs. If no signs are visible, leave this field blank. The City of Austin is currently creating an updated inventory of speed limits and this data will be available in time for the next map-a-thon.
