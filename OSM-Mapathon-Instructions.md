@@ -10,6 +10,7 @@
 * [Trail - Paved](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#trail---paved)
 * [Trail - Unpaved](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#trail---unpaved)
 * [Sharrows, Shared Lanes, Neighborhood Bikeways](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#sharrows-shared-lane-neighborhood-bikeway)
+* [OSM Buffered Bike Lane example](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#osm-buffered-bike-lane-example)
 * [Number of Lanes](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#number-of-lanes)
 * [Speed Limits](https://github.com/cityofaustin/atd-geospatial/wiki/OSM-Mapathon-Instructions#speed-limits)
 
