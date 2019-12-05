@@ -26,6 +26,7 @@ __NOTE:__ If you are an experienced OSM editor and would like to digitize new se
 
 ### Reference data ###
 You'll use [this map](https://austin.maps.arcgis.com/apps/webappviewer/index.html?id=291c7078509d44118e3af56ae9d5f5e6) to access the data we'll be inputting in the tags in OSM. Click on each street segment to view its `number of lanes`, `bicycle facility`, and `speed limit` data.
+[All Ages and Abilities Network](https://austin.maps.arcgis.com/apps/MapJournal/index.html?appid=dba125033d42453491b36ea5fb935eea)
 
 ### Orientation ###
 OSM uses left and right to reference the side of a road that has a particular characteristic. It is NOT related to the direction of travel. The left/right designation is always in reference to the direction that the line is drawn, which is indicated in OSM by an arrow on the line, as shown at right
