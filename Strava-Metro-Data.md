@@ -23,4 +23,6 @@ Given the size of the data, it's been compressed several times for ease of downl
     * OD
 * demographics.txt
 
-Once the data has been saved, Active Transportation Staff is notified.
+Once the data has been saved in G:\ATD\ATD_GIS\Active_Transportation\Strava\Strava_2019G:\ATD\ATD_GIS\Active_Transportation\Strava\
+
+, Active Transportation Staff is notified.
