@@ -6,7 +6,7 @@ To ensure DTS staff receives emails regarding updates to this data, reach out to
 
 ### Strava Data delivery/download ###
 
-All Strava data is accessible via (metroview.strava.com)[metroview.strava.com]. To request access, go to (metroview.strava.com/application)[https://metroview.strava.com/application] 
+All Strava data is accessible via [metroview.strava.com](metroview.strava.com). To request access, go to [metroview.strava.com/application](metroview.strava.com/application) 
 	To download the data:
 1)	 Login to your personalized sublicensee account at (metroview.strava.com)[metroview.strava.com]
 2)	Click on the “Data” tab at the top middle
