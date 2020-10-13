@@ -4,7 +4,7 @@ The City of Austin's Transportation Department has access to Strava Metro Data t
 To ensure DTS staff receives emails regarding updates to this data, reach out to Carl Seifert at TXDOT: Cseife-c@txdot.gov  
 
 
-### Strava Data delivery/download:###
+### Strava Data delivery/download ###
 
 All Strava data is accessible via (metroview.strava.com)[metroview.strava.com]. To request access, go to (metroview.strava.com/application)[https://metroview.strava.com/application] 
 	To download the data:
@@ -17,6 +17,4 @@ All Strava data is accessible via (metroview.strava.com)[metroview.strava.com]. 
 
 Strava has published a document that help users learn how to use their new Metroviewer and how to download the data they are interested on. It can be found (here)
 
-Once the data has been saved in G:\ATD\ATD_GIS\Active_Transportation\Strava\Strava_2019G:\ATD\ATD_GIS\Active_Transportation\Strava\
-
-, Active Transportation Staff is notified.
+Once the data has been saved in G:\ATD\ATD_GIS\Active_Transportation\Strava\Strava_2019G:\ATD\ATD_GIS\Active_Transportation\Strava\ notify the Active Transportation and Vision Zero divisions via email.
