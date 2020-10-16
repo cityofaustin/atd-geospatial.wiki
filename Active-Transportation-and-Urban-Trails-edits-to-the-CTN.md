@@ -1,5 +1,5 @@
 ## Field Edits
-Updating the CTN to reflect existing Active Transportation facilities and Urban Trails affect several fields in the CTN. Because the CTN contains 112 fields, it is recommended that only he selection of fields below should be visible while making this type of edit. Fields in **bold** need to be edited when updating the CTN, while the others may serve for reference:
+Updating the CTN to reflect existing Active Transportation facilities and Urban Trails affect several fields in the CTN. It is recommended that only the  fields below should be visible while making this type of edit. Fields in **bold** need to be edited when updating the CTN, while the others may serve for reference:
 
 * SEGMENT_ID: Unique segment id from Street Segment feature, NULL if modified
 
@@ -222,36 +222,30 @@ Updating the CTN to reflect existing Active Transportation facilities and Urban 
 ### NOTE:
 Not all conditions described will be applicable in every scenario, and some may need clarification from staff, or field inspection
 
-#### PENDING in this section: 
-
--[] Sketch out relationship between fields
-
--[] Bike facility may be used to fill in the detailed cross section
-
 
 ## Geometry Edits
-Geometric edits happen when new off-street facilities are added, and they will need to connect to the on-street segments for proper networking.
+Geometric edits happen when new off-street facilities are added, or when on- to off-street connections and crossing are mapped. The new geometry will need to connect to the relevant segments for proper networking.
 
-[] off-street crossings:
-these connect trails end-to-end across streets (and, ideally across ramps if they go along high-volume, high-speed roads).
-off-street crossings generally carry the level of comfort, which will may be lower than the level of comfort of the off-street facility, depending on several factors
+[] Off-street crossings:
+these connect trails end-to-end across streets.
+Off-street crossings generally carry the level of comfort, which will may be lower than the level of comfort of the off-street facility, depending on several factors. Generally the level of comfort will drop from High to Medium. Always ask ATSD staff if unsure.
 
-[] off-street connectors:these connect off-street segments end-to-end with on-street segments. 
+[] Off-street connectors:these connect off-street segments end-to-end with on-street segments. 
 off-street connectors may carry the level of comfort of the off-street facility if there is no street crossing
 
 ## Urban Trails
 
-[] urban trails geometries may vary from what is in the ctn. it is necessary to align ctn geometry to UT geometry.
+[] When Urban Trails are completed, align CTN geometry to UT geometry. The Urban Trails data can be found on MAINT. Ask Janny Phung at PWD for access to the data.
 
-[] sometimes urban trails are more segmented than the CTN. this may be due to their need to track different surface types for maintenance, etc. to maintain parity between the networks, whenever an existing urban trail is segmented, the CTN must be split. once the split happens, both new segments will carry the original network_id, as this will be needed for joins that use the network_id, and each new segment will carry a matching urban_trail_network_id.
+[] Urban Trails can be more segmented than the CTN. Whenever an existing urban trail is segmented, the CTN must be split.
 
-[] typically `Trail - Paved` is the bike facility that goes on an urban trail. However, note that bridges are bike facilities as well, and whenever an urban trail includes a bridge, the bridge must be accounted for. bike_facility `Trail - Paved` is usually assigned to either off-street connectors or off-street crossings depending on which geometry carries the level of comfort.
+[] The `BIKE_FACILITY` for Urban Trails is typically `Trail - Paved`, but sometimes it is `Bridge`. `Trail - Unpaved` has recently become acceptable for Urban Trails as well (see the Violet Crown Trail for reference). Whenever an Urban Trail crosses or connects with the street network, the `BIKE_FACILITY` is assigned to either off-street connectors or off-street crossings, depending on which geometry carries the level of comfort.
 
-[] because the definition of an urban trail has been evolving since the UTMP adoption of 2014, the bike_facility may sometimes be `trail - unpaved`
+
 
 [] not all segments from the urban trails dataset imported into the ctn will carry a high comfort paved rating. as previously mentioned, whenever a trail crosses a street, the crossing will be a lower comfort level. typically the comfort level assigned to crossings is medium, but there are trails that cross roads with lower than medium level of comforts. in these cases, it would be more accurate to record the level of crossing as lower than medium, although rules for assigning these values remain to be developed. it is possible that it may vary intersection by intersection. however, it is an important task, as it is not true that a street crossing is as comfortable as being on the off-street trail itself, and to record its level of comfort accurately may help guide planning decisions regarding intersection improvements.
 
-[] it is not only crossings and connectors that may be lower than high paved level of comfort. if an urban trail is not offset from a high-speed high-volume road, it may be inappropriate to assign high paved, and it may be better to assign helpful sidewalk level of comfort to it. the off-set distance is not a set measurement (although there could be a minimum threshold for high-paved) and may depend on other attributes of the parallel road.
+[] it is not only crossings and connectors that may be lower than high paved level of comfort. if an urban trail is not offset from a high-speed high-volume road, it may be inappropriate to assign high paved, and it may be better to assign helpful sidewalk level of comfort to it. the off-set distance is not a set measurement (although there could be a minimum threshold for high-paved) and may depend on other attributes of the parallel road. See Parmer Lane for reference.
 
 ### Reference Documents:
 
